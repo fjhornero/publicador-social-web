@@ -1,0 +1,6 @@
+body { margin: 0; background: #E8EBF1; color: #151A2D; font: 1rem/1.6 "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+h1 { font-size: 2.25rem; line-height: 1.1; margin: 1rem 0; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .25rem; }
+a { color: inherit; font-weight: 600; }
+img { border-radius: 20px; }
